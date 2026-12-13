@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Status
 
-Notes_App is a freshly created Godot 4.7 project. It has no scenes, scripts, main scene, export presets, or tests yet. Update this file with the architecture, and with test/export commands, once they exist.
+notes_app is a freshly created Godot 4.7 project. It has no scenes, scripts, main scene, export presets, or tests yet. Update this file with the architecture, and with test/export commands, once they exist.
 
 ## Commands
 
